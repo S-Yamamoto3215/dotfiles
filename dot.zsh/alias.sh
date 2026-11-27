@@ -6,11 +6,10 @@ alias ll="ls -lF"
 alias DS-delete="find ./ -name '.DS_Store' -exec rm -f {} \;"
 
 # trash-put
-alias rm='trash-put'
-alias rm-empty='trash-empty'
-alias rm-l='trash-list'
-alias rm-re='trash-restore'
-
+alias rm="$(brew --prefix trash-cli)/bin/trash-put"
+alias rm-empty="$(brew --prefix trash-cli)/bin/trash-empty"
+alias rm-l="$(brew --prefix trash-cli)/bin/trash-list"
+alias rm-re="$(brew --prefix trash-cli)/bin/trash-restore"
 
 # bundler
 alias be='bundle exec'
